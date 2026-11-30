@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.step -text
+*.stl -text
+*.dxf -text
+*.pdf -text
+*.png -text

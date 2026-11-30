@@ -1,0 +1,42 @@
+{
+  "name": "esp32_80x50",
+  "title": "ESP32 DevKit Enclosure",
+  "revision": "A",
+  "client": "Sample project",
+  "author": "K. Sharma",
+  "notes": [
+    "Two-piece FDM enclosure, M3 self-tapping PCB standoffs.",
+    "Lid retained by 4 x M3 SHCS into corner bosses."
+  ],
+  "board": {
+    "width": 80.0,
+    "length": 50.0,
+    "thickness": 1.6,
+    "component_height": 14.0,
+    "hole_diameter": 3.2,
+    "mounting_holes": [[-35.0, -20.0], [35.0, -20.0], [35.0, 20.0], [-35.0, 20.0]]
+  },
+  "enclosure": {
+    "wall": 2.4,
+    "floor": 2.0,
+    "side_clearance": 2.0,
+    "top_clearance": 1.5,
+    "corner_radius": 6.0,
+    "standoff_height": 5.0,
+    "standoff_diameter": 6.5,
+    "screw_pilot_diameter": 2.5,
+    "lid_thickness": 3.0,
+    "lid_lip_height": 2.5,
+    "lid_lip_thickness": 1.8,
+    "lid_fit_clearance": 0.25,
+    "corner_bosses": true,
+    "corner_boss_diameter": 4.6,
+    "cutout_clearance": 0.3
+  },
+  "cutouts": [
+    { "kind": "usb_c", "wall": "-X", "offset": 0.0 },
+    { "kind": "barrel_5_5", "wall": "+X", "offset": 0.0, "z": 7.0 },
+    { "kind": "jst_xh_2", "wall": "+Y", "offset": 28.0 },
+    { "kind": "push_button_16", "wall": "+Y", "offset": -28.0, "z": 12.0 }
+  ]
+}

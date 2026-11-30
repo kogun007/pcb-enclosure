@@ -1,0 +1,44 @@
+{
+  "name": "rpi_85x56",
+  "title": "Raspberry Pi 4 / 5 Enclosure",
+  "revision": "A",
+  "client": "Sample project",
+  "author": "K. Sharma",
+  "notes": [
+    "Ventilation slots omitted in this revision - see README roadmap.",
+    "Ethernet and dual USB-A stack require the tall side wall shown."
+  ],
+  "board": {
+    "width": 85.0,
+    "length": 56.0,
+    "thickness": 1.6,
+    "component_height": 18.0,
+    "hole_diameter": 3.2,
+    "mounting_holes": [[-29.0, -24.5], [29.0, -24.5], [29.0, 24.5], [-29.0, 24.5]]
+  },
+  "enclosure": {
+    "wall": 2.4,
+    "floor": 2.0,
+    "side_clearance": 2.0,
+    "top_clearance": 2.0,
+    "corner_radius": 6.0,
+    "standoff_height": 5.0,
+    "standoff_diameter": 6.5,
+    "screw_pilot_diameter": 2.5,
+    "lid_thickness": 3.0,
+    "lid_lip_height": 2.5,
+    "lid_lip_thickness": 1.8,
+    "lid_fit_clearance": 0.25,
+    "corner_bosses": true,
+    "corner_boss_diameter": 4.6,
+    "cutout_clearance": 0.4
+  },
+  "cutouts": [
+    { "kind": "usb_c", "wall": "-X", "offset": 12.0 },
+    { "kind": "hdmi_micro", "wall": "-X", "offset": -12.0 },
+    { "kind": "rj45", "wall": "+X", "offset": -8.0, "z": 14.0 },
+    { "kind": "usb_a", "wall": "+X", "offset": 12.0, "z": 16.0 },
+    { "kind": "usb_a", "wall": "+X", "offset": 12.0, "z": 8.0 },
+    { "kind": "sma", "wall": "+Y", "offset": 30.0, "z": 10.0 }
+  ]
+}

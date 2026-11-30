@@ -1,0 +1,39 @@
+{
+  "name": "nodemcu_48x26",
+  "title": "NodeMCU / ESP8266 Enclosure",
+  "revision": "A",
+  "client": "Sample project",
+  "author": "K. Sharma",
+  "notes": [
+    "Smallest reference design - good for quick quote turnaround."
+  ],
+  "board": {
+    "width": 48.0,
+    "length": 26.0,
+    "thickness": 1.6,
+    "component_height": 9.0,
+    "hole_diameter": 2.2,
+    "mounting_holes": [[-22.86, -10.16], [22.86, -10.16], [22.86, 10.16], [-22.86, 10.16]]
+  },
+  "enclosure": {
+    "wall": 2.0,
+    "floor": 1.6,
+    "side_clearance": 1.5,
+    "top_clearance": 1.5,
+    "corner_radius": 4.0,
+    "standoff_height": 4.0,
+    "standoff_diameter": 5.0,
+    "screw_pilot_diameter": 2.2,
+    "lid_thickness": 2.4,
+    "lid_lip_height": 2.0,
+    "lid_lip_thickness": 1.6,
+    "lid_fit_clearance": 0.2,
+    "corner_bosses": true,
+    "corner_boss_diameter": 4.0,
+    "cutout_clearance": 0.3
+  },
+  "cutouts": [
+    { "kind": "micro_usb", "wall": "-Y", "offset": 0.0 },
+    { "kind": "jst_ph_2", "wall": "+Y", "offset": 12.0 }
+  ]
+}
